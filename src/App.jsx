@@ -36,7 +36,7 @@ export default function App() {
       {/* Navbar */}
       <header className="fixed top-0 w-full bg-white/80 backdrop-blur border-b border-slate-200 z-50">
         <nav className="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
-          <span className="font-bold text-sky-500 text-lg">Adem</span>
+          <span className="font-bold text-sky-500 text-lg">{`>>`}</span>
           <ul className="flex gap-6 text-sm font-medium">
             {["about", "skills", "projects", "contact"].map((section) => (
               <li key={section}>
